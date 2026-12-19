@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+venv/
+
+# Local cache and checkpoints
+cache/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# OS files
+.DS_Store
